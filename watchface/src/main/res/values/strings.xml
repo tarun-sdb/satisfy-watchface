@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="watch_face_name">tarun × Coros</string>
+
+    <string name="flavor_selector_label">Overview</string>
+    <string name="flavor_physical_label">Physical</string>
+    <string name="flavor_environment_label">Environment</string>
+    <string name="flavor_training_label">Training</string>
+
+    <string name="slot_one_label">Load</string>
+    <string name="slot_two_label">Zone</string>
+</resources>
